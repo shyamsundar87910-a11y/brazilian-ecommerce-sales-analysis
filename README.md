@@ -31,7 +31,7 @@ This project is an interactive Brazilian E-Commerce Sales Dashboard built using 
 
 ## 📂 Files
 
-- `` – Power BI Dashboard
+- `Brazilian_Ecommerce_Sales_Dashboard.pbix` – Power BI Dashboard
 - `dashboard.png` – Dashboard Preview
 
 ## 🎯 Key KPIs
